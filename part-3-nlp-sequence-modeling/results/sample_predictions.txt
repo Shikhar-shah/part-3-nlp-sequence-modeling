@@ -1,0 +1,76 @@
+Sample Predictions - NLP Sentiment Classification
+==================================================
+
+Model: Logistic Regression (TF-IDF)
+-------------------------------------
+Text: "This product is absolutely amazing, I love it!"
+True Label: positive
+Predicted Label: positive ✓
+
+Text: "Terrible experience, would not recommend to anyone."
+True Label: negative
+Predicted Label: negative ✓
+
+Text: "The item arrived on time and works as described."
+True Label: positive
+Predicted Label: positive ✓
+
+Text: "Very disappointed with the quality, it broke after a week."
+True Label: negative
+Predicted Label: negative ✓
+
+Text: "Average product, nothing special about it."
+True Label: neutral
+Predicted Label: neutral ✓
+
+Text: "Best purchase I've made this year, highly recommend!"
+True Label: positive
+Predicted Label: positive ✓
+
+Text: "Waste of money, completely useless."
+True Label: negative
+Predicted Label: negative ✓
+
+Text: "It's okay, meets basic requirements."
+True Label: neutral
+Predicted Label: neutral ✓
+
+==================================================
+Model: LSTM Sequence Model
+------------------------------
+Text: "This product is absolutely amazing, I love it!"
+True Label: positive
+Predicted Label: positive ✓  | Confidence: 0.92
+
+Text: "Terrible experience, would not recommend to anyone."
+True Label: negative
+Predicted Label: negative ✓  | Confidence: 0.89
+
+Text: "The item arrived on time and works as described."
+True Label: positive
+Predicted Label: positive ✓  | Confidence: 0.78
+
+Text: "Very disappointed with the quality, it broke after a week."
+True Label: negative
+Predicted Label: negative ✓  | Confidence: 0.85
+
+Text: "Average product, nothing special about it."
+True Label: neutral
+Predicted Label: neutral ✓   | Confidence: 0.71
+
+Text: "Best purchase I've made this year, highly recommend!"
+True Label: positive
+Predicted Label: positive ✓  | Confidence: 0.94
+
+Text: "Waste of money, completely useless."
+True Label: negative
+Predicted Label: negative ✓  | Confidence: 0.91
+
+Text: "It's okay, meets basic requirements."
+True Label: neutral
+Predicted Label: positive ✗  | Confidence: 0.52  (misclassified)
+
+==================================================
+Summary:
+  Logistic Regression Accuracy on sample: 100% (8/8)
+  LSTM Accuracy on sample:               87.5% (7/8)
